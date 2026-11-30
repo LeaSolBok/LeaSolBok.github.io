@@ -172,9 +172,9 @@
       "answers": "landmarksquiz",
       "icon_url": "https://quiziverse.app/icons/com.soldar.landmarksquiz.png?v=1ac53bd149e2",
       "icon_sha256": "1ac53bd149e25e364223cf660916d2262aa6aadd49acfbd896460130a2657c67",
-      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.landmarksquiz.png?v=962d241aa3dc",
-      "app_store_icon_sha256": "962d241aa3dc9cd573e02007659be7b5eb1055daaab8f8b3ead587c3bbfd3708",
-      "app_store_name": "Quiz: Landmarks"
+      "app_store_icon_url": "https://quiziverse.app/icons/com.soldar.landmarksquiz.png?v=1ac53bd149e2",
+      "app_store_icon_sha256": "1ac53bd149e25e364223cf660916d2262aa6aadd49acfbd896460130a2657c67",
+      "app_store_name": "Who is it? 2027"
     },
     {
       "id": "com.soldar.carlogoquiz",
